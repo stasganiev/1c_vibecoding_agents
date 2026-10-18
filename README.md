@@ -102,7 +102,7 @@ flowchart TD
 
 ## Автор
 
-Стас Ганиев, Senior 1С-разработчик. Ведёт курс [«AI-арсенал для разработчика 1С»](https://cors.su/ai-arsenal-dlya-razrabotchika-1s/) и Telegram-канал [OneSCast](https://t.me/OneSCast).
+Стас Ганиев, Senior 1С-разработчик, сайт [ganiev.pro](https://ganiev.pro/ru/). Ведёт курс [«AI-арсенал для разработчика 1С»](https://cors.su/ai-arsenal-dlya-razrabotchika-1s/) и Telegram-канал [OneSCast](https://t.me/OneSCast).
 
 ## Лицензия
 
